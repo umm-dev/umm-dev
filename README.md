@@ -1,5 +1,10 @@
 ## Hi there 👋
 
+I'm Axel, or umm-dev, and I love being a developer.
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=umm-dev)
+
+
 <!--
 **umm-dev/umm-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
